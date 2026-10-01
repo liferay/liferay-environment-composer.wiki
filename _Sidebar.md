@@ -1,22 +1,26 @@
 **[Home](Home)**
 
-**Setup**
-- [Configuration](Configuration)
-- [lec CLI](lec-CLI)
-- [Gradle Tasks](Gradle-Tasks)
+**Getting set up**
+
+- [Configuring the Environment](Configuring-the-Environment)
+- [lec CLI Reference](lec-CLI-Reference)
+- [Gradle Task Reference](Gradle-Task-Reference)
 
 **Liferay**
-- [Liferay](Liferay)
+
+- [Customizing the Liferay Image](Customizing-the-Liferay-Image)
 - [Document Library](Document-Library)
-- [Keycloak SAML](Keycloak-SAML)
+- [SAML with Keycloak](SAML-with-Keycloak)
 
 **Services**
-- [Databases](Databases)
-- [Elasticsearch](Elasticsearch)
-- [Webserver](Webserver)
-- [Mail](Mail)
-- [LDAP](LDAP)
+
+- [Database Service](Database-Service)
+- [Elasticsearch Service](Elasticsearch-Service)
+- [Webserver Service](Webserver-Service)
+- [Mail Service](Mail-Service)
+- [LDAP Service](LDAP-Service)
 
 **Operations**
-- [Data and Sharing](Data-and-Sharing)
-- [Profiling](Profiling)
+
+- [Saving and Sharing Data](Saving-and-Sharing-Data)
+- [Profiling Liferay](Profiling-Liferay)

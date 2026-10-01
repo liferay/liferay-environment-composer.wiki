@@ -1,6 +1,6 @@
 ## Enable standalone Elasticsearch
 
-[Enable the service](Configuration#enable-a-service) `elasticsearch`. It supports Liferay clustering out of the box.
+[Enable the service](Configuring-the-Environment#enable-a-service) `elasticsearch`. It supports Liferay clustering out of the box.
 
 ```properties
 lr.docker.environment.service.enabled[elasticsearch]=true

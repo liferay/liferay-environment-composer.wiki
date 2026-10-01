@@ -41,7 +41,7 @@ lr.docker.environment.hotfix.urls=\
 
 Or run `lec hotfix`: it lists hotfixes for the project's Liferay version, downloads the one you pick, and adds its URL to the property.
 
-Clean up downloaded hotfixes with [`./gradlew cleanPrepareHotfixes`](Gradle-Tasks#clean-up-prepared-hotfixes).
+Clean up downloaded hotfixes with [`./gradlew cleanPrepareHotfixes`](Gradle-Task-Reference).
 
 ## Enable clustering
 
@@ -63,16 +63,8 @@ LIFERAY_DEBUG_PORT=8000-8009
 LIFERAY_YOURKIT_PORT=10001-10010
 ```
 
-See [Configuration → Ports](Configuration#ports) for how ranges and `*.localhost` URLs work.
+See [Configuring the Environment → Ports](Configuring-the-Environment#ports) for how ranges and `*.localhost` URLs work.
 
 ## JVM arguments
 
 Edit `LIFERAY_JVM_OPTS` in `./liferay-jvm-opts.env`. It ships with defaults tuned for server performance.
-
-## Reset user passwords
-
-For imported databases, set `lr.docker.environment.liferay.user.password` to the password you want to sign in with for existing users.
-
-```properties
-lr.docker.environment.liferay.user.password=test
-```

@@ -6,13 +6,13 @@
 | `gradle-local.properties` | Local overrides of the same keys (gitignored) |
 | `ports.env` | Host port ranges for each service |
 | `liferay-jvm-opts.env` | Liferay JVM arguments |
-| `configs/common/` | Files baked into the Liferay image (see [Liferay](Liferay)) |
+| `configs/common/` | Files baked into the Liferay image (see [Customizing the Liferay Image](Customizing-the-Liferay-Image)) |
 
 Boolean properties accept `true` or `1`.
 
 ## Enable a service
 
-Every optional service is toggled the same way: set `lr.docker.environment.service.enabled[<service>]` to `true`, or pick it interactively with [`lec service`](lec-CLI#enable-services).
+Every optional service is toggled the same way: set `lr.docker.environment.service.enabled[<service>]` to `true`, or pick it interactively with [`lec service`](lec-CLI-Reference#enable-services).
 
 ```properties
 lr.docker.environment.service.enabled[mysql]=true
@@ -29,7 +29,7 @@ LIFERAY_PORT=8080-8089
 DATABASE_PORT=54321-54330
 ```
 
-Each service page lists its own port variables. Run [`lec ports`](lec-CLI#print-ports) to see what was actually chosen.
+Each service page lists its own port variables. Run [`lec ports`](lec-CLI-Reference#print-ports) to see what was actually chosen.
 
 `lec ports` prints both `http://localhost:<port>` and `http://<namespace>.localhost:<port>` for browser-facing ports. The `*.localhost` form gives each project a distinct hostname, so the browser keeps separate sessions per project. Either URL works.
 
@@ -50,4 +50,4 @@ lr.docker.environment.service.version[postgres]=16.3
 lr.docker.environment.service.version[sqlserver]=2022-CU21-ubuntu-22.04
 ```
 
-For the Liferay image itself, see [Liferay → Set the Liferay version](Liferay#set-the-liferay-version).
+For the Liferay image itself, see [Customizing the Liferay Image → Set the Liferay version](Customizing-the-Liferay-Image#set-the-liferay-version).

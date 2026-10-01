@@ -58,7 +58,7 @@ lec remove           # pick one or more projects to tear down and delete (alias:
 lec ports
 ```
 
-See [Configuration → Ports](Configuration#ports).
+See [Configuring the Environment → Ports](Configuring-the-Environment#ports).
 
 ## Data
 

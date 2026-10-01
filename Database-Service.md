@@ -1,6 +1,6 @@
 ## Enable a database
 
-[Enable](Configuration#enable-a-service) exactly one of:
+[Enable](Configuring-the-Environment#enable-a-service) exactly one of:
 
 | Database | Service name |
 |:--|:--|
@@ -14,7 +14,7 @@
 lr.docker.environment.service.enabled[mysql]=true
 ```
 
-To use a different engine version, see [Configuration → Docker image versions](Configuration#docker-image-versions).
+To use a different engine version, see [Configuring the Environment → Docker image versions](Configuring-the-Environment#docker-image-versions).
 
 ## Default login
 
@@ -54,6 +54,14 @@ Configuration is copied from a clone of `liferay/liferay-lxc`, expected at `~/de
 
 ```sh
 export LXC_REPOSITORY_PATH=/home/me/dev/projects/liferay-lxc
+```
+
+## Reset user passwords
+
+For imported databases, set `lr.docker.environment.liferay.user.password` to the password you want to sign in with for existing users.
+
+```properties
+lr.docker.environment.liferay.user.password=test
 ```
 
 ## Enable database partitioning

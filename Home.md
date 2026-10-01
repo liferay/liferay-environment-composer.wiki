@@ -9,7 +9,7 @@ This workspace is set up so you can immediately spin up an environment with Life
 ./gradlew stop    # shut it down
 ```
 
-For day-to-day use, set up the [`lec` CLI](lec-CLI), which creates per-ticket workspaces and wraps the common tasks.
+For day-to-day use, set up the [`lec` CLI](lec-CLI-Reference), which creates per-ticket workspaces and wraps the common tasks.
 
 ## Requirements
 
@@ -18,23 +18,27 @@ For day-to-day use, set up the [`lec` CLI](lec-CLI), which creates per-ticket wo
 
 ## Key concepts
 
-- **Properties-driven.** Nearly everything is toggled in `gradle.properties`. See [Configuration](Configuration).
-- **Ephemeral data by default.** Stopping the environment deletes container data so every start is a clean reproduction. See [Data and Sharing](Data-and-Sharing#keep-data-between-restarts) to change this.
-- **No bind-mounts.** Container directories are never bind-mounted to the host, which avoids Docker user-permission issues. Use [`exportContainerData`](Data-and-Sharing#export-container-data) to save state instead.
+- **Properties-driven.** Nearly everything is toggled in `gradle.properties`. See [Configuring the Environment](Configuring-the-Environment).
+- **Ephemeral data by default.** Stopping the environment deletes container data so every start is a clean reproduction. See [Saving and Sharing Data](Saving-and-Sharing-Data#keep-data-between-restarts) to change this.
+- **No bind-mounts.** Container directories are never bind-mounted to the host, which avoids Docker user-permission issues. Use [`exportContainerData`](Saving-and-Sharing-Data#export-container-data) to save state instead.
 
 ## Guide
 
 | Page | Covers |
 |:--|:--|
-| [Configuration](Configuration) | `gradle.properties`, enabling services, ports, image versions |
-| [Liferay](Liferay) | Image version, deploying artifacts/configs/hotfixes, clustering, JVM args |
+| **Getting set up** | |
+| [Configuring the Environment](Configuring-the-Environment) | `gradle.properties`, enabling services, ports, image versions |
+| [lec CLI Reference](lec-CLI-Reference) | The convenience script |
+| [Gradle Task Reference](Gradle-Task-Reference) | Every `./gradlew` task |
+| **Liferay** | |
+| [Customizing the Liferay Image](Customizing-the-Liferay-Image) | Version, deploying artifacts/configs/hotfixes, clustering, JVM args |
 | [Document Library](Document-Library) | Importing a DL, store types, LibreOffice, media previews |
-| [Databases](Databases) | MySQL, PostgreSQL, DB2, MariaDB, SQL Server, dump import, partitioning |
-| [Elasticsearch](Elasticsearch) | Standalone Elasticsearch |
-| [Webserver](Webserver) | NGINX, HTTPS, ModSecurity, hostnames |
-| [Keycloak SAML](Keycloak-SAML) | Keycloak as a SAML IdP |
-| [Mail](Mail) · [LDAP](LDAP) | Supporting services |
-| [Profiling](Profiling) | Glowroot, YourKit |
-| [Data and Sharing](Data-and-Sharing) | Export/import container data, share a workspace |
-| [Gradle Tasks](Gradle-Tasks) | Every `./gradlew` task |
-| [lec CLI](lec-CLI) | The convenience script |
+| [SAML with Keycloak](SAML-with-Keycloak) | Keycloak as a SAML IdP |
+| **Services** | |
+| [Database Service](Database-Service) | MySQL, PostgreSQL, DB2, MariaDB, SQL Server, dump import, partitioning |
+| [Elasticsearch Service](Elasticsearch-Service) | Standalone Elasticsearch |
+| [Webserver Service](Webserver-Service) | NGINX, HTTPS, ModSecurity, hostnames |
+| [Mail Service](Mail-Service) · [LDAP Service](LDAP-Service) | Supporting services |
+| **Operations** | |
+| [Saving and Sharing Data](Saving-and-Sharing-Data) | Persisting, exporting, and importing data; sharing a workspace |
+| [Profiling Liferay](Profiling-Liferay) | Glowroot, YourKit |

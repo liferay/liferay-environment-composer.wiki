@@ -1,6 +1,6 @@
 ## Enable NGINX
 
-[Enable the service](Configuration#enable-a-service) `webserver`. It supports Liferay clustering out of the box.
+[Enable the service](Configuring-the-Environment#enable-a-service) `webserver`. It supports Liferay clustering out of the box.
 
 ```properties
 lr.docker.environment.service.enabled[webserver]=true

@@ -4,7 +4,7 @@ Configure Liferay SAML with Keycloak as the identity provider.
 
 ## 1. Enable Keycloak
 
-[Enable the service](Configuration#enable-a-service) `keycloak`:
+[Enable the service](Configuring-the-Environment#enable-a-service) `keycloak`:
 
 ```properties
 lr.docker.environment.service.enabled[keycloak]=true

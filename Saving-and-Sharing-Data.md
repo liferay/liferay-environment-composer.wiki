@@ -53,4 +53,4 @@ Zips the workspace as-is, including the declared data folder, into a timestamped
 
 To use a shared workspace, unzip it, `cd` into it, and run `./gradlew start`.
 
-`lec share` adds export and encryption options; see [lec CLI → Share](lec-CLI#share-a-workspace).
+`lec share` adds export and encryption options; see [lec CLI Reference → Share a workspace](lec-CLI-Reference#share-a-workspace).

@@ -4,7 +4,7 @@ Either:
 
 1. Put the document library folder at `./configs/common/data/document_library`, or
 
-1. Include it in a data directory set by `lr.docker.environment.data.directory` (see [Data and Sharing](Data-and-Sharing#import-container-data)).
+1. Include it in a data directory set by `lr.docker.environment.data.directory` (see [Saving and Sharing Data](Saving-and-Sharing-Data#import-container-data)).
 
 ### Very large Document Libraries
 
@@ -47,7 +47,7 @@ lr.docker.environment.s3.endpoint=
 
 ## Enable LibreOffice integration
 
-[Enable the service](Configuration#enable-a-service) `libreoffice`.
+[Enable the service](Configuring-the-Environment#enable-a-service) `libreoffice`.
 
 ```properties
 lr.docker.environment.service.enabled[libreoffice]=true

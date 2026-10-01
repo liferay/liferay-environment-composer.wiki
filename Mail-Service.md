@@ -1,6 +1,6 @@
 ## Enable the mail service
 
-[Enable the service](Configuration#enable-a-service) `mail`.
+[Enable the service](Configuring-the-Environment#enable-a-service) `mail`.
 
 ```properties
 lr.docker.environment.service.enabled[mail]=true
